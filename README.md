@@ -1,8 +1,3 @@
-
-
-### 🧠 **Password Security Analysis**
-
-```markdown
 # 🔐 Password Security Analysis
 
 This mini-project analyzes password strength and common weaknesses using the **RockYou dataset** to identify trends in insecure password practices. The goal is to highlight vulnerabilities in password habits and promote better security hygiene through data-driven insights.
