@@ -47,11 +47,11 @@ This project explores:
 ## 🧠 Results
 
 Visuals generated:
-- `top_passwords.png`  <img width="800" height="500" alt="top_passwords" src="https://github.com/user-attachments/assets/c43b65c3-86e6-4317-b303-5f385ff91a59" />
+- <img width="200" height="400" alt="top_passwords" src="https://github.com/user-attachments/assets/c43b65c3-86e6-4317-b303-5f385ff91a59" />
 
-- `length_distribution.png`  <img width="800" height="500" alt="length_distribution" src="https://github.com/user-attachments/assets/9b1481a3-38c5-4935-9963-51e19898abaa" />
+- <img width="200" height="400" alt="length_distribution" src="https://github.com/user-attachments/assets/9b1481a3-38c5-4935-9963-51e19898abaa" />
 
-- `password_strength_pie.png` <img width="500" height="500" alt="password_strength_pie" src="https://github.com/user-attachments/assets/f3c4e70e-970c-4fcc-b65e-31ee6617b3c4" />
+- <img width="200" height="200" alt="password_strength_pie" src="https://github.com/user-attachments/assets/f3c4e70e-970c-4fcc-b65e-31ee6617b3c4" />
 
 
 These plots collectively demonstrate poor password hygiene and emphasize the need for stronger password policies and user education.
